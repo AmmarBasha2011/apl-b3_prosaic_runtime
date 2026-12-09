@@ -1,20 +1,20 @@
 {
-  "name": "b3_prosaic_runtime",
-  "package": "b3-prosaic-runtime",
-  "version": "1.0.0",
-  "title": "مكتبة b3_prosaic_runtime — مكتبة prosaic_runtime للغة APL للغة APL",
-  "description": "مكتبة prosaic_runtime للغة APL. كلمات عربية للغة APL تلف حزمة prosaic_runtime.",
-  "entry": "b3_prosaic_runtime_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "b3-prosaic-runtime"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "b3_prosaic_runtime"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-b3_prosaic_runtime"
+ "name": "b3_prosaic_runtime",
+ "package": "b3-prosaic-runtime",
+ "version": "1.0.0",
+ "title": "مكتبة b3_prosaic_runtime للغة APL",
+ "description": "مكتبة prosaic_runtime للغة APL. كلمات عربية للغة APL تلف حزمة prosaic_runtime.",
+ "entry": "b3_prosaic_runtime_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "b3-prosaic-runtime"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "b3_prosaic_runtime"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-b3_prosaic_runtime"
 }
