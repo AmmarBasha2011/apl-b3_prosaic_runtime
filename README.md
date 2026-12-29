@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة b3_prosaic_runtime للغة APL
 
 مكتبة prosaic_runtime للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `prosaic_runtime`.
